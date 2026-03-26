@@ -1,3 +1,6 @@
+# GeoELAN 2.7.8
+- Bump time crate and license year.
+
 # GeoELAN 2.7.7
 - FIX `cam2eaf` Default output dir fixed. Now properly defaults to parent dir of specified clip if not specified via `--outdir`.
 - FIX `eaf2geo` Include ELAN tier name in KML/GeoJSON file names.
