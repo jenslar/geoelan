@@ -26,12 +26,12 @@ pub fn run(args: &clap::ArgMatches) -> std::io::Result<Vec<EafPoint>> {
         println!(
             "{:4}. MP4: {}\n      LRV: {}",
             i + 1,
-            gp.mp4
+            gp.path_high
                 .as_deref()
                 .map(|p| p.display().to_string())
                 .as_deref()
                 .unwrap_or("None"),
-            gp.lrv
+            gp.path_low
                 .as_deref()
                 .map(|p| p.display().to_string())
                 .as_deref()

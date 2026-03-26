@@ -17,9 +17,9 @@ mod model;
 mod plot;
 mod text;
 
-const VERSION: &'static str = "2.7.7";
+const VERSION: &'static str = "2.7.8";
 const AUTHOR: &'static str = "Jens Larsson";
-const BUILD: &'static str = "2050-05-23";
+const BUILD: &'static str = "2026-03-26";
 const REPO: &'static str = "https://github.com/jenslar/geoelan";
 
 fn main() -> ExitCode {

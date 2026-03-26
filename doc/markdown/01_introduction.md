@@ -1,4 +1,4 @@
-**GeoELAN v2.7.7 2025-05-23**
+**GeoELAN v2.7.8 2026-03-26**
 
 **Important:**
 > **GoPro Hero 12 Black is not supported** since it does not have a GPS module.

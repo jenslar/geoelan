@@ -51,7 +51,7 @@ pub(crate) fn gps2plot(
                     "{:4}. MP4: {}",
                     i + 1,
                     gopro_file
-                        .mp4
+                        .path_high
                         .as_ref()
                         .and_then(|f| f.to_str())
                         .unwrap_or("High-resolution MP4 not set")
@@ -59,7 +59,7 @@ pub(crate) fn gps2plot(
                 println!(
                     "      LRV: {}",
                     gopro_file
-                        .lrv
+                        .path_low
                         .as_ref()
                         .and_then(|f| f.to_str())
                         .unwrap_or("Low-resolution MP4 not set")

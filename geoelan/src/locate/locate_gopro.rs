@@ -75,7 +75,7 @@ pub fn run(args: &clap::ArgMatches) -> std::io::Result<()> {
                 );
                 println!(
                     "┃     HI: {}",
-                    file.mp4
+                    file.path_high
                         .as_ref()
                         .and_then(|f| f.to_str())
                         .unwrap_or("High-resolution MP4 not found")
@@ -84,7 +84,7 @@ pub fn run(args: &clap::ArgMatches) -> std::io::Result<()> {
                 println!(
                     "┃{:2}.  HI: {}",
                     i2 + 1,
-                    file.mp4
+                    file.path_high
                         .as_ref()
                         .and_then(|f| f.to_str())
                         .unwrap_or("High-resolution MP4 not found")
@@ -92,7 +92,7 @@ pub fn run(args: &clap::ArgMatches) -> std::io::Result<()> {
             }
             println!(
                 "┃     LO: {}",
-                file.lrv
+                file.path_low
                     .as_ref()
                     .and_then(|f| f.to_str())
                     .unwrap_or("Low-resolution MP4 not found")
