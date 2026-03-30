@@ -1,3 +1,6 @@
+# GeoELAN 2.7.9
+- Bumped gpmf-rs crate with an attempt to fix Hero 13 compatibility.
+
 # GeoELAN 2.7.8
 - Bump time crate and license year.
 

@@ -1,6 +1,6 @@
 [package]
 name = "geoelan"
-version = "2.7.8"
+version = "2.7.9"
 authors = ["Jens Larsson <jens.dev@fastmail.com>"]
 description = "GeoELAN is a command-line tool for annotating GoPro/Garmin VIRB GPS logs using ELAN"
 edition = "2021"
