@@ -1,6 +1,7 @@
 **GeoELAN v2.7.9 2026-03-30**
 
 > **Important:**
+> - **GoPro Hero 13 Black** once again changes/introduces new identifiers used to derive which clips belong to the same recording session. Hence, I need to update my GPMF crate (<https://github.com/jenslar/gpmf-rs>), before Hero 13 is properly supported.
 > - **GoPro Hero 12 Black does not have a GPS module and is not supported**. GoPro Hero 13 Black once again has a GPS and should be compatible.
 > - **Garmin has discontinued the VIRB Ultra 30**. Use a GoPro with a GPS module instead.
 > We still have and use VIRBs, so GeoELAN will continue to support these and the FIT-format.
