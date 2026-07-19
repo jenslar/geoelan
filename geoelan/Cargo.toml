@@ -1,6 +1,6 @@
 [package]
 name = "geoelan"
-version = "2.7.9"
+version = "2.7.10"
 authors = ["Jens Larsson <jens.dev@fastmail.com>"]
 description = "GeoELAN is a command-line tool for annotating GoPro/Garmin VIRB GPS logs using ELAN"
 edition = "2021"
@@ -18,7 +18,7 @@ walkdir = "2"
 rand = "0.9.0"
 regex = "1.10"
 plotly = {version = "0.12.1", features = ["plotly_embed_js", "kaleido"]}
-fit-rs = {git = "https://github.com/jenslar/fit-rs.git"}
-gpmf-rs = {git = "https://github.com/jenslar/gpmf-rs.git"}
-eaf-rs = {git = "https://github.com/jenslar/eaf-rs.git"}
-mp4iter = {git = "https://github.com/jenslar/mp4iter.git"}
+fit-rs = {git = "https://github.com/jenslar/fit-rs.git", rev = "5e29fae"}
+gpmf-rs = {git = "https://github.com/jenslar/gpmf-rs.git", rev = "a5c51c6"}
+eaf-rs = {git = "https://github.com/jenslar/eaf-rs.git", rev = "a54d394"}
+mp4iter = {git = "https://github.com/jenslar/mp4iter.git", rev = "948034d"}
