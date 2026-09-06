@@ -1,0 +1,41 @@
+# ELAN (Version 6.9) [Computer software]. 2024. Nijmegen: Max Planck Institute for Psycholinguistics, The Language Archive. Retrieved from https://archive.mpi.nl/tla/elan
+elan:
+  type: Misc # 'Computer software' not valid
+  title: ELAN
+  version: 7.0
+  author: The Language Archive
+  publisher: Max Planck Institute for Psycholinguistics
+  date: 2025
+  location: Nijemegen, the Netherlands
+  url: https://archive.mpi.nl/tla/elan
+
+# Larsson, J. 2024. GeoELAN Manual. Lund: Lund University Humanities Lab. <https://github.com/jenslar/geoelan>
+geoelan:
+  type: Misc
+  title: GeoELAN manual
+  date: 2026
+  author:
+    - Larsson, Jens
+  location: Lund, Sweden
+  affiliation: Lund University Humanities Lab
+  url: https://github.com/jenslar/geoelan
+
+# Larsson et al, 2021. Integrating behavioral and geospatial data on the timeline: towards new dimensions of analysis, *International Journal of Social Research Methodology*, 24:1, 1-13, DOI: [10.1080/13645579.2020.1763705](https://doi.org/10.1080/13645579.2020.1763705)
+larsson2021:
+  type: Article
+  title: "Integrating behavioral and geospatial data on the timeline: towards new dimensions of analysis"
+  author:
+    - Larsson, Jens
+    - Burenhult, Niclas
+    - Kruspe, Nicole
+    - Purves, Ross S.
+    - Rothstein, Mikael
+    - Sercombe, Peter
+  parent:
+    type: Periodical # Journal not valid
+    title: International Journal of Social Research Methodology
+    volume: 24
+    issue: 1
+    pages: 1-13
+  doi: 10.1080/13645579.2020.1763705
+  url: https://doi.org/10.1080/13645579.2020.1763705

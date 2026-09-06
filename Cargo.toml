@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "cli",
+    "gui",
+    "lib",
+]
+resolver = "2"
+
+[workspace.package]
+name = "geoelan"
+edition = "2024"
+authors = ["Jens Larsson <jens.dev@fastmail.com>"]

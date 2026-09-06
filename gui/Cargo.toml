@@ -1,0 +1,40 @@
+[package]
+name = "geoelan-gui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# GUI specific crates
+eframe = "0.36"
+egui = "0.36"
+egui_extras = { version = "0.36", features = ["all_loaders"] }
+egui_plot = "0.37"
+# pmtiles = "0.23"
+rfd = "0.17.2"
+walkers = { version = "0.58", features = ["pmtiles", "mvt"] }
+walkers_extras = "0.58"
+
+# Shared funtioncality between GUI/CLI versions.
+geoelan-lib = { path = "../lib/" }
+
+[package.metadata.bundle]
+name = "GeoELAN"
+identifier = "com.jenslar.geoelan"
+icon = [
+    "gui/icon/geoelan.icon",
+    "gui/icon/geoelan_Exports/geoelan-iOS-Default-64@2x.png"
+]
+description = "Geo-reference ELAN annotations"
+copyright = "Jens Larsson 2026"
+category = "Utility"
+
+# [target.stable-aarch64-apple-darwin]
+# [target.stable-x86_64-apple-darwin]
+# package.metadata.bundle.resources = [
+#     "../bin/x86_64-apple-darwin/ffmpeg"
+# ]
+
+# [target.stable-x86_64-pc-windows-gnu]
+# package.metadata.bundle.resources = [
+#     "../bin/x86_64-pc-windows-gnu/ffmpeg.exe"
+# ]
