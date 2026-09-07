@@ -85,6 +85,8 @@ Exporting a ELAN-file will also join located clips for the recording session, wh
 
 Clicking "Export" will open a window with a few options for what telemetry to include in the ELAN-file. Geo-tier will add a tier with geo-coordinates as annotation values and a time series for altitude. There are also options for including IMU (accelerometer and gyroscope) data, and for GoPro devices data that relate to how well the camera could lock on to satellites. IMU data is downsampled 20 times (originally around 200Hz) and geo-data 10 times (originally around 10Hz), but you can always export the full-resolution data via "Export geo-data" or "Export CSV".
 
+Please note that it may take some time to join the clips. The export is not done until the export status in the export window says "Export succeeded" and there is a new button saying "Show files".
+
 ![Export ELAN-file](img/geoelan-gui-export.png "Exporting ELAN-file, options")
 
 ### Export geo-data
